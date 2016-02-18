@@ -1,6 +1,12 @@
 # Wiki del Repositorio
 
-## Proyectos
+## Contenido
 
-1. MicroStrategy
+### Virtualización (Vagrant) 
+
+1. Instalación
+2. Configuración
+3. Ejecución
+
+
 
